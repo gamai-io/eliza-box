@@ -8,7 +8,7 @@
 Technical report + reproducible prototypes + raw results for making very small language models (8M–1B) disproportionately
 useful by combining **deterministic external computation** with **looped depth** and **sleep-style consolidation**.
 
-**Paper:** [`paper/ELIZA_BOX_REPORT.pdf`](paper/ELIZA_BOX_REPORT.pdf) (9 pages) · [`paper/ELIZA_BOX_REPORT.md`](paper/ELIZA_BOX_REPORT.md) · **Zenodo DOI:** [10.5281/zenodo.25799763](https://doi.org/10.5281/zenodo.25799763)
+**Article:** [https://dev.to/renatoschustdot/eliza-box-deterministic-oracle-boxes-looped-depth-and-sleep-consolidation-for-small-language-k0n](https://dev.to/renatoschustdot/eliza-box-deterministic-oracle-boxes-looped-depth-and-sleep-consolidation-for-small-language-k0n) · **Paper:** [`paper/ELIZA_BOX_REPORT.pdf`](paper/ELIZA_BOX_REPORT.pdf) (9 pages) · [`paper/ELIZA_BOX_REPORT.md`](paper/ELIZA_BOX_REPORT.md) · **Zenodo DOI:** [10.5281/zenodo.25799763](https://doi.org/10.5281/zenodo.25799763)
 
 ## What is in this repository
 
