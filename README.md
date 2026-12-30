@@ -3,11 +3,12 @@
 [![Paper PDF](https://img.shields.io/badge/paper-PDF-red)](paper/ELIZA_BOX_REPORT.pdf)
 [![License: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue)](LICENSE)
 [![License: CC BY 4.0](https://img.shields.io/badge/report-CC%20BY%204.0-lightgrey)](paper/ELIZA_BOX_REPORT.md)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25799763.svg)](https://doi.org/10.5281/zenodo.25799763)
 
 Technical report + reproducible prototypes + raw results for making very small language models (8M–1B) disproportionately
 useful by combining **deterministic external computation** with **looped depth** and **sleep-style consolidation**.
 
-**Paper:** [`paper/ELIZA_BOX_REPORT.pdf`](paper/ELIZA_BOX_REPORT.pdf) (9 pages) · [`paper/ELIZA_BOX_REPORT.md`](paper/ELIZA_BOX_REPORT.md)
+**Paper:** [`paper/ELIZA_BOX_REPORT.pdf`](paper/ELIZA_BOX_REPORT.pdf) (9 pages) · [`paper/ELIZA_BOX_REPORT.md`](paper/ELIZA_BOX_REPORT.md) · **Zenodo DOI:** [10.5281/zenodo.25799763](https://doi.org/10.5281/zenodo.25799763)
 
 ## What is in this repository
 
@@ -86,6 +87,7 @@ Code: Apache-2.0 (`LICENSE`). Report/paper: CC BY 4.0. If you cite this work, us
   author = {\v{S}uster, Renato},
   year = {2026},
   note = {Technical report v1.0.0, GAMA TRADE d.o.o.},
-  url = {https://github.com/gamai-io/eliza-box}
+  url = {https://github.com/gamai-io/eliza-box},
+  doi = {10.5281/zenodo.25799763}
 }
 ```

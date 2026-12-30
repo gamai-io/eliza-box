@@ -12,6 +12,9 @@ lang: en
 > (ELIZA pravila + kalkulator/datumi/jedinice + citatni verifikator) i mini „circuit-in-weights” demo.
 > Nijedan rezultat ne dokazuje da 8M–1B model od nule parira 9B modelu; svi brojevi su mali, reproduktivni i navedeni sa ograničenjima.
 
+
+> **Zenodo DOI:** [10.5281/zenodo.25799763](https://doi.org/10.5281/zenodo.25799763) · GitHub: https://github.com/gamai-io/eliza-box
+
 # Abstract
 
 We study how to obtain disproportionate quality from very small language models (8M–1B parameters) by combining
