@@ -1,0 +1,9 @@
+{
+ "task": "3bit_addition_mod8",
+ "pairs": 64,
+ "params": 808,
+ "fp32_acc": 1.0,
+ "int8_weight_acc": 1.0,
+ "trace_sha256": "e8101b3c2a187cd64e6c2049bda45a26ba379b6b4f4869ca7455297d9902e6bf",
+ "note": "exactly 64/64 if acc==1.0; demonstrates weights can host deterministic arithmetic with verification"
+}

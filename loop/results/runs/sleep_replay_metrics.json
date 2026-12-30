@@ -1,0 +1,28 @@
+{
+ "arm": "replay",
+ "before": {
+  "old_loss": 6.6918148422241215,
+  "new_loss": 4.604176165262858
+ },
+ "after": {
+  "old_loss": 6.142753168741862,
+  "new_loss": 4.707921803792318
+ },
+ "old_delta": -0.5490616734822593,
+ "new_delta": 0.1037456385294595,
+ "args": {
+  "arm": "replay",
+  "out": "./exp/sleep_replay",
+  "base": "./loop_clean_run",
+  "data": "./sleep_data",
+  "steps": 512,
+  "lr": 0.0006,
+  "min_lr": 6e-05,
+  "warmup": 32,
+  "micro": 4,
+  "accum": 4,
+  "seed": 17
+ },
+ "params": 32247552,
+ "sec": 87.2
+}

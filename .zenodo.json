@@ -1,0 +1,10 @@
+{
+  "title": "ELIZA-BOX: Deterministic Oracle Boxes, Looped Depth, and Sleep Consolidation for Small Language Models",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "creators": [{"name": "Šuster, Renato", "affiliation": "GAMA TRADE d.o.o., Bosnia and Herzegovina"}],
+  "keywords": ["small language models", "determinism", "ELIZA", "looped transformers", "sleep consolidation", "oracle", "Bosnian", "reproducibility"],
+  "related_identifiers": [{"identifier": "https://github.com/gamai-io/eliza-box", "relation": "isSupplementTo", "scheme": "url"}]
+}

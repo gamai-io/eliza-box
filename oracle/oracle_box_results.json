@@ -1,0 +1,33 @@
+{
+ "oracle_box": {
+  "bs_exact": {
+   "acc": 1.0,
+   "ok": 80,
+   "n": 80,
+   "trace_sha256": "d5e92fe371c5a9c31b9a43c9b57fc08d8db85231e3a0c65d3ce83f7261d53189"
+  },
+  "bs_script": {
+   "acc": 1.0,
+   "ok": 40,
+   "n": 40,
+   "trace_sha256": "5924929aa28299093b77a07e5edf81324516421550367c4805f657ab18c826ed"
+  },
+  "bs_toolcall": {
+   "tool_name_acc": 1.0,
+   "ok_name": 50,
+   "n": 50,
+   "gold_schema_valid": 50,
+   "trace_sha256": "b8e762c44394c8e48cfb087edd4d3443347dcb4f04e19cbacb32db50444b274c"
+  },
+  "bs_techqa": {
+   "extractive_exact": 1.0,
+   "citation_recall": 1.0,
+   "ok_exact": 60,
+   "ok_cite": 60,
+   "n": 60,
+   "trace_sha256": "c24277ab1393eb7f15687b896e3ddfaa434b0a5216e7f3b9bf67e9bfea8cb40a"
+  }
+ },
+ "model": "deterministic-rules-v1",
+ "eliza_rules": 12
+}

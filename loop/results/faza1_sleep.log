@@ -1,0 +1,37 @@
+[22:43:58] waiting for loop sweep
+[01:23:59] loop done; build sleep data
+{'old_train': 7769332, 'old_dev': 155385, 'new_train': 20000000, 'new_dev': 935008, 'old_sources': ['bosnian_corpus_v1', 'bosnian_wiki'], 'new_sources': ['opc_code', 'opc_code2']}
+[01:23:59] START sleep naive
+BEFORE naive {'old_loss': 6.6918148422241215, 'new_loss': 4.604176165262858}
+step 128 {'step': 128, 'loss': 4.7164, 'ce_new': 4.7164, 'ce_old': 0.0, 'kl_old': 0.0, 'lr': 0.0005, 'gnorm': 0.6675, 'sec': 21.2}
+step 256 {'step': 256, 'loss': 4.3262, 'ce_new': 4.3262, 'ce_old': 0.0, 'kl_old': 0.0, 'lr': 0.0004, 'gnorm': 0.6736, 'sec': 42.3}
+step 384 {'step': 384, 'loss': 4.6765, 'ce_new': 4.6765, 'ce_old': 0.0, 'kl_old': 0.0, 'lr': 0.0002, 'gnorm': 0.6194, 'sec': 63.4}
+step 512 {'step': 512, 'loss': 4.6404, 'ce_new': 4.6404, 'ce_old': 0.0, 'kl_old': 0.0, 'lr': 0.0001, 'gnorm': 0.6238, 'sec': 84.5}
+RESULT {"arm": "naive", "before": {"old_loss": 6.6918148422241215, "new_loss": 4.604176165262858}, "after": {"old_loss": 8.15028153737386, "new_loss": 4.5950863138834634}, "old_delta": 1.4584666951497391, "new_delta": -0.009089851379394887, "args": {"arm": "naive", "out": "./exp/sleep_naive", "base": "./loop_clean_run", "data": "./sleep_data", "steps": 512, "lr": 0.0006, "min_lr": 6e-05, "warmup": 32, "micro": 4, "accum": 4, "seed": 17}, "params": 32247552, "sec": 86.3}
+[01:25:31] done sleep naive rc=0
+[01:25:31] START sleep replay
+BEFORE replay {'old_loss': 6.6918148422241215, 'new_loss': 4.604176165262858}
+step 128 {'step': 128, 'loss': 5.5238, 'ce_new': 2.3782, 'ce_old': 3.1456, 'kl_old': 0.0, 'lr': 0.0005, 'gnorm': 0.7074, 'sec': 21.4}
+step 256 {'step': 256, 'loss': 5.3379, 'ce_new': 2.1617, 'ce_old': 3.1761, 'kl_old': 0.0, 'lr': 0.0004, 'gnorm': 0.7137, 'sec': 42.7}
+step 384 {'step': 384, 'loss': 5.6657, 'ce_new': 2.4409, 'ce_old': 3.2248, 'kl_old': 0.0, 'lr': 0.0002, 'gnorm': 0.673, 'sec': 64.0}
+step 512 {'step': 512, 'loss': 5.4024, 'ce_new': 2.3885, 'ce_old': 3.0139, 'kl_old': 0.0, 'lr': 0.0001, 'gnorm': 0.6658, 'sec': 85.3}
+RESULT {"arm": "replay", "before": {"old_loss": 6.6918148422241215, "new_loss": 4.604176165262858}, "after": {"old_loss": 6.142753168741862, "new_loss": 4.707921803792318}, "old_delta": -0.5490616734822593, "new_delta": 0.1037456385294595, "args": {"arm": "replay", "out": "./exp/sleep_replay", "base": "./loop_clean_run", "data": "./sleep_data", "steps": 512, "lr": 0.0006, "min_lr": 6e-05, "warmup": 32, "micro": 4, "accum": 4, "seed": 17}, "params": 32247552, "sec": 87.2}
+[01:27:04] done sleep replay rc=0
+[01:27:04] START sleep sleep_kl
+BEFORE sleep_kl {'old_loss': 6.6918148422241215, 'new_loss': 4.604176165262858}
+step 128 {'step': 128, 'loss': 2.3792, 'ce_new': 2.3659, 'ce_old': 0.0, 'kl_old': 0.0132, 'lr': 0.0005, 'gnorm': 0.4539, 'sec': 27.9}
+step 256 {'step': 256, 'loss': 2.1581, 'ce_new': 2.1461, 'ce_old': 0.0, 'kl_old': 0.0119, 'lr': 0.0004, 'gnorm': 0.4382, 'sec': 55.4}
+step 384 {'step': 384, 'loss': 2.4215, 'ce_new': 2.411, 'ce_old': 0.0, 'kl_old': 0.0105, 'lr': 0.0002, 'gnorm': 0.4428, 'sec': 82.8}
+step 512 {'step': 512, 'loss': 2.3722, 'ce_new': 2.3649, 'ce_old': 0.0, 'kl_old': 0.0073, 'lr': 0.0001, 'gnorm': 0.4186, 'sec': 110.2}
+RESULT {"arm": "sleep_kl", "before": {"old_loss": 6.6918148422241215, "new_loss": 4.604176165262858}, "after": {"old_loss": 6.7018429438273115, "new_loss": 4.650554847717285}, "old_delta": 0.01002810160319001, "new_delta": 0.046378682454427, "args": {"arm": "sleep_kl", "out": "./exp/sleep_sleep_kl", "base": "./loop_clean_run", "data": "./sleep_data", "steps": 512, "lr": 0.0006, "min_lr": 6e-05, "warmup": 32, "micro": 4, "accum": 4, "seed": 17}, "params": 32247552, "sec": 112.0}
+[01:29:02] done sleep sleep_kl rc=0
+[01:29:02] START sleep sleep_prio
+BEFORE sleep_prio {'old_loss': 6.6918148422241215, 'new_loss': 4.604176165262858}
+prio pool 500 loss range 3.1386260986328125 8.622989654541016
+step 128 {'step': 128, 'loss': 2.2797, 'ce_new': 2.268, 'ce_old': 0.0, 'kl_old': 0.0117, 'lr': 0.0005, 'gnorm': 0.4321, 'sec': 28.3}
+step 256 {'step': 256, 'loss': 2.3165, 'ce_new': 2.308, 'ce_old': 0.0, 'kl_old': 0.0085, 'lr': 0.0004, 'gnorm': 0.4526, 'sec': 56.5}
+step 384 {'step': 384, 'loss': 2.2783, 'ce_new': 2.2666, 'ce_old': 0.0, 'kl_old': 0.0116, 'lr': 0.0002, 'gnorm': 0.444, 'sec': 84.3}
+step 512 {'step': 512, 'loss': 2.2772, 'ce_new': 2.2708, 'ce_old': 0.0, 'kl_old': 0.0064, 'lr': 0.0001, 'gnorm': 0.4344, 'sec': 112.1}
+RESULT {"arm": "sleep_prio", "before": {"old_loss": 6.6918148422241215, "new_loss": 4.604176165262858}, "after": {"old_loss": 6.716819089253743, "new_loss": 4.652138646443685}, "old_delta": 0.025004247029621673, "new_delta": 0.0479624811808268, "args": {"arm": "sleep_prio", "out": "./exp/sleep_sleep_prio", "base": "./loop_clean_run", "data": "./sleep_data", "steps": 512, "lr": 0.0006, "min_lr": 6e-05, "warmup": 32, "micro": 4, "accum": 4, "seed": 17}, "params": 32247552, "sec": 113.9}
+[01:31:07] done sleep sleep_prio rc=0
+[01:31:07] ALL_SLEEP_DONE

@@ -1,0 +1,28 @@
+{
+ "arm": "sleep_kl",
+ "before": {
+  "old_loss": 6.6918148422241215,
+  "new_loss": 4.604176165262858
+ },
+ "after": {
+  "old_loss": 6.7018429438273115,
+  "new_loss": 4.650554847717285
+ },
+ "old_delta": 0.01002810160319001,
+ "new_delta": 0.046378682454427,
+ "args": {
+  "arm": "sleep_kl",
+  "out": "./exp/sleep_sleep_kl",
+  "base": "./loop_clean_run",
+  "data": "./sleep_data",
+  "steps": 512,
+  "lr": 0.0006,
+  "min_lr": 6e-05,
+  "warmup": 32,
+  "micro": 4,
+  "accum": 4,
+  "seed": 17
+ },
+ "params": 32247552,
+ "sec": 112.0
+}

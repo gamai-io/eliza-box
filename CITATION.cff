@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use the ELIZA-BOX report, prototypes, or results, please cite this repository and the Zenodo record."
+title: "ELIZA-BOX: Deterministic Oracle Boxes, Looped Depth, and Sleep Consolidation for Small Language Models"
+type: report
+version: 1.0.0
+date-released: 2026-12-30
+authors:
+  - name: "Šuster, Renato"
+    affiliation: "GAMA TRADE d.o.o., Bosnia and Herzegovina"
+license: Apache-2.0
+repository-code: "https://github.com/gamai-io/eliza-box"

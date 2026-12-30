@@ -1,0 +1,662 @@
+[22:43:30] START loop sweep
+[22:43:30] START fixed3 seed=17
+looped-inject-gain: 8,654,592 params on cuda loss_all=False
+step   128  loss 5.6276  gnorm 0.787  60,880 tok/s
+step   256  loss 5.0552  gnorm 0.535  61,773 tok/s
+step   384  loss 4.7414  gnorm 0.444  61,745 tok/s
+step   512  loss 4.6407  gnorm 0.440  61,614 tok/s
+step   512  dev 4.6947
+step   640  loss 4.5394  gnorm 0.396  61,612 tok/s
+step   768  loss 4.4494  gnorm 0.351  61,606 tok/s
+step   896  loss 4.2880  gnorm 0.393  61,612 tok/s
+step  1024  loss 4.2262  gnorm 0.383  61,608 tok/s
+step  1024  dev 4.3456
+step  1152  loss 4.1345  gnorm 0.357  61,342 tok/s
+step  1280  loss 4.1354  gnorm 0.341  61,612 tok/s
+step  1408  loss 4.1288  gnorm 0.336  61,608 tok/s
+step  1536  loss 4.0739  gnorm 0.335  61,608 tok/s
+step  1536  dev 4.1723
+step  1664  loss 3.9494  gnorm 0.347  61,606 tok/s
+step  1792  loss 3.9112  gnorm 0.333  61,610 tok/s
+step  1920  loss 3.9355  gnorm 0.340  61,611 tok/s
+step  2048  loss 3.9139  gnorm 0.332  61,606 tok/s
+step  2048  dev 4.0398
+step  2176  loss 3.8535  gnorm 0.354  61,354 tok/s
+step  2304  loss 3.9147  gnorm 0.338  61,610 tok/s
+step  2432  loss 3.8728  gnorm 0.338  61,610 tok/s
+step  2560  loss 3.8502  gnorm 0.341  61,601 tok/s
+step  2560  dev 3.9481
+step  2688  loss 3.7830  gnorm 0.336  61,613 tok/s
+step  2816  loss 3.7988  gnorm 0.356  61,610 tok/s
+step  2944  loss 3.8069  gnorm 0.352  61,606 tok/s
+step  3072  loss 3.7335  gnorm 0.353  61,626 tok/s
+step  3072  dev 3.8648
+step  3200  loss 3.7258  gnorm 0.362  61,371 tok/s
+step  3328  loss 3.7402  gnorm 0.375  61,618 tok/s
+step  3456  loss 3.7854  gnorm 0.357  61,526 tok/s
+step  3584  loss 3.7208  gnorm 0.376  61,506 tok/s
+step  3584  dev 3.8087
+step  3712  loss 3.6203  gnorm 0.364  61,601 tok/s
+step  3840  loss 3.6618  gnorm 0.370  61,605 tok/s
+step  3968  loss 3.7543  gnorm 0.376  61,602 tok/s
+step  4096  loss 3.6497  gnorm 0.390  61,616 tok/s
+step  4096  dev 3.7799
+[22:52:43] train fixed3 seed=17 rc=0
+[22:52:53] eval fixed3 seed=17 done
+[22:52:53] START thin seed=17
+thin: 8,919,296 params on cuda loss_all=False
+step   128  loss 6.1847  gnorm 0.658  83,536 tok/s
+step   256  loss 5.4389  gnorm 0.634  84,013 tok/s
+step   384  loss 4.9745  gnorm 0.418  83,369 tok/s
+step   512  loss 4.8230  gnorm 0.380  83,144 tok/s
+step   512  dev 4.8594
+step   640  loss 4.6958  gnorm 0.366  83,559 tok/s
+step   768  loss 4.5928  gnorm 0.335  85,258 tok/s
+step   896  loss 4.4467  gnorm 0.341  84,684 tok/s
+step  1024  loss 4.3699  gnorm 0.333  86,479 tok/s
+step  1024  dev 4.4730
+step  1152  loss 4.2738  gnorm 0.326  84,127 tok/s
+step  1280  loss 4.2849  gnorm 0.316  84,905 tok/s
+step  1408  loss 4.2788  gnorm 0.312  83,968 tok/s
+step  1536  loss 4.1860  gnorm 0.307  84,179 tok/s
+step  1536  dev 4.2644
+step  1664  loss 4.0730  gnorm 0.320  83,726 tok/s
+step  1792  loss 4.0183  gnorm 0.309  84,023 tok/s
+step  1920  loss 4.0329  gnorm 0.310  81,515 tok/s
+step  2048  loss 4.0004  gnorm 0.304  83,365 tok/s
+step  2048  dev 4.1206
+step  2176  loss 3.9629  gnorm 0.325  81,582 tok/s
+step  2304  loss 3.9983  gnorm 0.314  70,791 tok/s
+step  2432  loss 3.9523  gnorm 0.327  76,320 tok/s
+step  2560  loss 3.9337  gnorm 0.321  78,175 tok/s
+step  2560  dev 4.0158
+step  2688  loss 3.8817  gnorm 0.320  75,654 tok/s
+step  2816  loss 3.9022  gnorm 0.331  78,206 tok/s
+step  2944  loss 3.8757  gnorm 0.330  75,181 tok/s
+step  3072  loss 3.8220  gnorm 0.337  74,068 tok/s
+step  3072  dev 3.9358
+step  3200  loss 3.8064  gnorm 0.342  74,290 tok/s
+step  3328  loss 3.8335  gnorm 0.348  73,667 tok/s
+step  3456  loss 3.8501  gnorm 0.340  76,122 tok/s
+step  3584  loss 3.8118  gnorm 0.366  77,093 tok/s
+step  3584  dev 3.8784
+step  3712  loss 3.7224  gnorm 0.350  75,074 tok/s
+step  3840  loss 3.7328  gnorm 0.357  76,166 tok/s
+step  3968  loss 3.8310  gnorm 0.352  74,891 tok/s
+step  4096  loss 3.7325  gnorm 0.375  76,323 tok/s
+step  4096  dev 3.8474
+[23:00:00] train thin seed=17 rc=0
+[23:00:19] eval thin seed=17 done
+[23:00:19] START rand3 seed=17
+looped-inject-gain: 8,654,592 params on cuda loss_all=True
+step   128  loss 5.6411  gnorm 0.746  53,847 tok/s
+step   256  loss 5.1101  gnorm 0.589  54,451 tok/s
+step   384  loss 4.8057  gnorm 0.434  53,779 tok/s
+step   512  loss 4.6754  gnorm 0.395  54,736 tok/s
+step   512  dev 4.7107
+step   640  loss 4.5787  gnorm 0.362  54,995 tok/s
+step   768  loss 4.5156  gnorm 0.319  55,249 tok/s
+step   896  loss 4.3744  gnorm 0.341  54,695 tok/s
+step  1024  loss 4.3219  gnorm 0.320  54,741 tok/s
+step  1024  dev 4.4067
+step  1152  loss 4.2447  gnorm 0.310  53,348 tok/s
+step  1280  loss 4.2414  gnorm 0.300  54,708 tok/s
+step  1408  loss 4.2763  gnorm 0.304  54,020 tok/s
+step  1536  loss 4.1735  gnorm 0.299  54,671 tok/s
+step  1536  dev 4.2438
+step  1664  loss 4.0427  gnorm 0.310  53,497 tok/s
+step  1792  loss 4.0075  gnorm 0.307  54,656 tok/s
+step  1920  loss 4.0289  gnorm 0.307  54,904 tok/s
+step  2048  loss 3.9839  gnorm 0.298  54,541 tok/s
+step  2048  dev 4.0929
+step  2176  loss 3.9625  gnorm 0.303  54,524 tok/s
+step  2304  loss 3.9900  gnorm 0.308  53,134 tok/s
+step  2432  loss 3.9554  gnorm 0.317  53,733 tok/s
+step  2560  loss 3.9259  gnorm 0.312  54,954 tok/s
+step  2560  dev 3.9934
+step  2688  loss 3.8637  gnorm 0.307  54,848 tok/s
+step  2816  loss 3.8988  gnorm 0.317  54,054 tok/s
+step  2944  loss 3.8924  gnorm 0.321  56,017 tok/s
+step  3072  loss 3.8206  gnorm 0.314  53,742 tok/s
+step  3072  dev 3.9170
+step  3200  loss 3.8031  gnorm 0.319  53,120 tok/s
+step  3328  loss 3.8215  gnorm 0.333  54,289 tok/s
+step  3456  loss 3.8547  gnorm 0.320  54,044 tok/s
+step  3584  loss 3.8079  gnorm 0.342  54,044 tok/s
+step  3584  dev 3.8633
+step  3712  loss 3.7031  gnorm 0.332  53,613 tok/s
+step  3840  loss 3.7420  gnorm 0.335  53,478 tok/s
+step  3968  loss 3.8304  gnorm 0.342  55,452 tok/s
+step  4096  loss 3.7540  gnorm 0.351  53,627 tok/s
+step  4096  dev 3.8366
+[23:10:45] train rand3 seed=17 rc=0
+[23:10:56] eval rand3 seed=17 done
+[23:10:56] START fixed4 seed=17
+looped-inject-gain: 8,654,592 params on cuda loss_all=False
+step   128  loss 5.6082  gnorm 0.719  46,357 tok/s
+step   256  loss 5.0511  gnorm 0.659  46,945 tok/s
+step   384  loss 4.7313  gnorm 0.452  46,936 tok/s
+step   512  loss 4.6174  gnorm 0.454  46,801 tok/s
+step   512  dev 4.7898
+step   640  loss 4.5180  gnorm 0.401  46,823 tok/s
+step   768  loss 4.4350  gnorm 0.371  46,785 tok/s
+step   896  loss 4.2320  gnorm 0.368  46,836 tok/s
+step  1024  loss 4.2019  gnorm 0.407  46,765 tok/s
+step  1024  dev 4.5775
+step  1152  loss 4.1042  gnorm 0.362  46,691 tok/s
+step  1280  loss 4.1186  gnorm 0.352  46,814 tok/s
+step  1408  loss 4.0923  gnorm 0.357  46,774 tok/s
+step  1536  loss 4.0477  gnorm 0.346  46,813 tok/s
+step  1536  dev 4.4552
+step  1664  loss 3.9268  gnorm 0.360  46,853 tok/s
+step  1792  loss 3.8811  gnorm 0.344  46,736 tok/s
+step  1920  loss 3.9051  gnorm 0.348  46,850 tok/s
+step  2048  loss 3.8948  gnorm 0.339  46,920 tok/s
+step  2048  dev 4.3443
+step  2176  loss 3.8272  gnorm 0.353  46,790 tok/s
+step  2304  loss 3.8820  gnorm 0.348  47,014 tok/s
+step  2432  loss 3.8607  gnorm 0.366  47,009 tok/s
+step  2560  loss 3.8263  gnorm 0.350  47,010 tok/s
+step  2560  dev 4.3023
+step  2688  loss 3.7562  gnorm 0.351  47,012 tok/s
+step  2816  loss 3.7835  gnorm 0.375  47,005 tok/s
+step  2944  loss 3.7863  gnorm 0.371  47,008 tok/s
+step  3072  loss 3.7036  gnorm 0.364  47,014 tok/s
+step  3072  dev 4.2146
+step  3200  loss 3.6999  gnorm 0.373  46,985 tok/s
+step  3328  loss 3.6984  gnorm 0.369  47,141 tok/s
+step  3456  loss 3.7714  gnorm 0.364  47,134 tok/s
+step  3584  loss 3.6944  gnorm 0.379  47,135 tok/s
+step  3584  dev 4.1497
+step  3712  loss 3.5954  gnorm 0.375  47,137 tok/s
+step  3840  loss 3.6232  gnorm 0.395  47,138 tok/s
+step  3968  loss 3.7287  gnorm 0.379  47,141 tok/s
+step  4096  loss 3.6396  gnorm 0.412  47,137 tok/s
+step  4096  dev 4.1438
+[23:22:59] train fixed4 seed=17 rc=0
+[23:23:09] eval fixed4 seed=17 done
+[23:23:09] START rand4 seed=17
+looped-inject-gain: 8,654,592 params on cuda loss_all=True
+step   128  loss 5.6635  gnorm 0.764  41,016 tok/s
+step   256  loss 5.1066  gnorm 0.577  40,867 tok/s
+step   384  loss 4.7931  gnorm 0.417  40,393 tok/s
+step   512  loss 4.6865  gnorm 0.403  41,558 tok/s
+step   512  dev 4.7099
+step   640  loss 4.5816  gnorm 0.357  42,002 tok/s
+step   768  loss 4.5213  gnorm 0.320  42,166 tok/s
+step   896  loss 4.3724  gnorm 0.344  41,678 tok/s
+step  1024  loss 4.3154  gnorm 0.321  41,862 tok/s
+step  1024  dev 4.4055
+step  1152  loss 4.2501  gnorm 0.322  41,170 tok/s
+step  1280  loss 4.2463  gnorm 0.315  41,404 tok/s
+step  1408  loss 4.2916  gnorm 0.307  41,291 tok/s
+step  1536  loss 4.1694  gnorm 0.308  42,001 tok/s
+step  1536  dev 4.2470
+step  1664  loss 4.0639  gnorm 0.321  40,736 tok/s
+step  1792  loss 4.0195  gnorm 0.305  41,457 tok/s
+step  1920  loss 4.0310  gnorm 0.318  42,023 tok/s
+step  2048  loss 4.0049  gnorm 0.315  41,423 tok/s
+step  2048  dev 4.0957
+step  2176  loss 3.9678  gnorm 0.316  41,640 tok/s
+step  2304  loss 4.0091  gnorm 0.318  40,205 tok/s
+step  2432  loss 3.9548  gnorm 0.318  40,986 tok/s
+step  2560  loss 3.9517  gnorm 0.321  41,602 tok/s
+step  2560  dev 3.9981
+step  2688  loss 3.8670  gnorm 0.316  42,032 tok/s
+step  2816  loss 3.9120  gnorm 0.326  41,166 tok/s
+step  2944  loss 3.8895  gnorm 0.332  42,654 tok/s
+step  3072  loss 3.8228  gnorm 0.327  40,382 tok/s
+step  3072  dev 3.9181
+step  3200  loss 3.8190  gnorm 0.332  40,437 tok/s
+step  3328  loss 3.8243  gnorm 0.348  41,383 tok/s
+step  3456  loss 3.8730  gnorm 0.332  41,070 tok/s
+step  3584  loss 3.8049  gnorm 0.351  41,097 tok/s
+step  3584  dev 3.8650
+step  3712  loss 3.7190  gnorm 0.340  40,641 tok/s
+step  3840  loss 3.7431  gnorm 0.343  41,071 tok/s
+step  3968  loss 3.8336  gnorm 0.348  42,189 tok/s
+step  4096  loss 3.7522  gnorm 0.358  40,812 tok/s
+step  4096  dev 3.8381
+[23:36:50] train rand4 seed=17 rc=0
+[23:37:00] eval rand4 seed=17 done
+[23:37:00] START fixed3 seed=18
+looped-inject-gain: 8,654,592 params on cuda loss_all=False
+step   128  loss 5.4899  gnorm 0.860  60,764 tok/s
+step   256  loss 5.0750  gnorm 0.736  61,603 tok/s
+step   384  loss 4.8522  gnorm 0.527  61,619 tok/s
+step   512  loss 4.6633  gnorm 0.514  61,615 tok/s
+step   512  dev 4.6877
+step   640  loss 4.5213  gnorm 0.434  61,622 tok/s
+step   768  loss 4.4217  gnorm 0.426  61,624 tok/s
+step   896  loss 4.3494  gnorm 0.422  61,618 tok/s
+step  1024  loss 4.2214  gnorm 0.394  61,615 tok/s
+step  1024  dev 4.3374
+step  1152  loss 4.1253  gnorm 0.408  61,354 tok/s
+step  1280  loss 4.0300  gnorm 0.389  61,609 tok/s
+step  1408  loss 4.0881  gnorm 0.400  61,623 tok/s
+step  1536  loss 4.0597  gnorm 0.359  61,631 tok/s
+step  1536  dev 4.1531
+step  1664  loss 4.0057  gnorm 0.521  61,635 tok/s
+step  1792  loss 4.0406  gnorm 0.369  61,620 tok/s
+step  1920  loss 3.8753  gnorm 0.381  61,625 tok/s
+step  2048  loss 3.9666  gnorm 0.381  61,622 tok/s
+step  2048  dev 4.0350
+step  2176  loss 3.8034  gnorm 0.382  61,366 tok/s
+step  2304  loss 3.9019  gnorm 0.390  61,618 tok/s
+step  2432  loss 3.8688  gnorm 0.359  61,618 tok/s
+step  2560  loss 3.8334  gnorm 0.355  61,624 tok/s
+step  2560  dev 3.9357
+step  2688  loss 3.8134  gnorm 0.374  61,623 tok/s
+step  2816  loss 3.8280  gnorm 0.399  61,627 tok/s
+step  2944  loss 3.7005  gnorm 0.376  61,633 tok/s
+step  3072  loss 3.7598  gnorm 0.385  61,636 tok/s
+step  3072  dev 3.8604
+step  3200  loss 3.7500  gnorm 0.395  61,374 tok/s
+step  3328  loss 3.7024  gnorm 0.407  61,630 tok/s
+step  3456  loss 3.6997  gnorm 0.380  61,627 tok/s
+step  3584  loss 3.6702  gnorm 0.378  61,603 tok/s
+step  3584  dev 3.8040
+step  3712  loss 3.6490  gnorm 0.408  61,637 tok/s
+step  3840  loss 3.6750  gnorm 0.413  61,639 tok/s
+step  3968  loss 3.6387  gnorm 0.417  61,608 tok/s
+step  4096  loss 3.7186  gnorm 0.398  61,601 tok/s
+step  4096  dev 3.7751
+[23:46:13] train fixed3 seed=18 rc=0
+[23:46:23] eval fixed3 seed=18 done
+[23:46:23] START thin seed=18
+thin: 8,919,296 params on cuda loss_all=False
+step   128  loss 6.1192  gnorm 0.756  82,932 tok/s
+step   256  loss 5.5305  gnorm 0.606  84,484 tok/s
+step   384  loss 5.0964  gnorm 0.425  84,648 tok/s
+step   512  loss 4.8565  gnorm 0.394  84,342 tok/s
+step   512  dev 4.8541
+step   640  loss 4.7172  gnorm 0.362  84,403 tok/s
+step   768  loss 4.5787  gnorm 0.364  84,699 tok/s
+step   896  loss 4.5075  gnorm 0.333  83,752 tok/s
+step  1024  loss 4.3565  gnorm 0.327  84,152 tok/s
+step  1024  dev 4.4592
+step  1152  loss 4.2807  gnorm 0.336  83,696 tok/s
+step  1280  loss 4.1585  gnorm 0.311  84,158 tok/s
+step  1408  loss 4.2168  gnorm 0.340  84,082 tok/s
+step  1536  loss 4.1603  gnorm 0.305  83,572 tok/s
+step  1536  dev 4.2497
+step  1664  loss 4.0914  gnorm 0.317  83,564 tok/s
+step  1792  loss 4.1506  gnorm 0.328  84,633 tok/s
+step  1920  loss 4.0025  gnorm 0.331  84,224 tok/s
+step  2048  loss 4.0624  gnorm 0.319  84,085 tok/s
+step  2048  dev 4.1224
+step  2176  loss 3.9195  gnorm 0.329  83,260 tok/s
+step  2304  loss 4.0076  gnorm 0.326  83,952 tok/s
+step  2432  loss 3.9690  gnorm 0.331  84,026 tok/s
+step  2560  loss 3.9193  gnorm 0.323  83,970 tok/s
+step  2560  dev 4.0158
+step  2688  loss 3.9146  gnorm 0.332  83,371 tok/s
+step  2816  loss 3.9287  gnorm 0.342  83,329 tok/s
+step  2944  loss 3.8035  gnorm 0.331  83,582 tok/s
+step  3072  loss 3.8649  gnorm 0.344  83,952 tok/s
+step  3072  dev 3.9384
+step  3200  loss 3.8465  gnorm 0.350  83,718 tok/s
+step  3328  loss 3.8143  gnorm 0.354  84,290 tok/s
+step  3456  loss 3.8011  gnorm 0.352  84,190 tok/s
+step  3584  loss 3.7463  gnorm 0.345  84,213 tok/s
+step  3584  dev 3.8832
+step  3712  loss 3.7293  gnorm 0.350  84,025 tok/s
+step  3840  loss 3.7730  gnorm 0.373  84,145 tok/s
+step  3968  loss 3.7488  gnorm 0.373  84,211 tok/s
+step  4096  loss 3.8233  gnorm 0.365  84,245 tok/s
+step  4096  dev 3.8531
+[23:53:08] train thin seed=18 rc=0
+[23:53:26] eval thin seed=18 done
+[23:53:26] START rand3 seed=18
+looped-inject-gain: 8,654,592 params on cuda loss_all=True
+step   128  loss 5.5197  gnorm 0.962  54,672 tok/s
+step   256  loss 5.1287  gnorm 0.662  55,461 tok/s
+step   384  loss 4.8944  gnorm 0.472  55,244 tok/s
+step   512  loss 4.7196  gnorm 0.405  54,747 tok/s
+step   512  dev 4.7080
+step   640  loss 4.5824  gnorm 0.381  55,086 tok/s
+step   768  loss 4.4953  gnorm 0.369  54,159 tok/s
+step   896  loss 4.4384  gnorm 0.339  55,458 tok/s
+step  1024  loss 4.3018  gnorm 0.324  54,037 tok/s
+step  1024  dev 4.3975
+step  1152  loss 4.2284  gnorm 0.318  54,565 tok/s
+step  1280  loss 4.1220  gnorm 0.307  54,276 tok/s
+step  1408  loss 4.2053  gnorm 0.331  54,962 tok/s
+step  1536  loss 4.1415  gnorm 0.304  55,245 tok/s
+step  1536  dev 4.2074
+step  1664  loss 4.0559  gnorm 0.318  54,584 tok/s
+step  1792  loss 4.1377  gnorm 0.321  55,423 tok/s
+step  1920  loss 3.9503  gnorm 0.310  54,614 tok/s
+step  2048  loss 4.0449  gnorm 0.312  54,375 tok/s
+step  2048  dev 4.0881
+step  2176  loss 3.8818  gnorm 0.327  54,354 tok/s
+step  2304  loss 4.0042  gnorm 0.318  53,764 tok/s
+step  2432  loss 3.9389  gnorm 0.316  54,508 tok/s
+step  2560  loss 3.9104  gnorm 0.316  54,479 tok/s
+step  2560  dev 3.9877
+step  2688  loss 3.8975  gnorm 0.329  56,278 tok/s
+step  2816  loss 3.9091  gnorm 0.327  54,648 tok/s
+step  2944  loss 3.7838  gnorm 0.322  54,959 tok/s
+step  3072  loss 3.8612  gnorm 0.335  54,749 tok/s
+step  3072  dev 3.9169
+step  3200  loss 3.8370  gnorm 0.338  53,502 tok/s
+step  3328  loss 3.8078  gnorm 0.332  53,896 tok/s
+step  3456  loss 3.7980  gnorm 0.332  55,624 tok/s
+step  3584  loss 3.7416  gnorm 0.333  53,828 tok/s
+step  3584  dev 3.8630
+step  3712  loss 3.7313  gnorm 0.342  54,746 tok/s
+step  3840  loss 3.7784  gnorm 0.355  55,202 tok/s
+step  3968  loss 3.7333  gnorm 0.357  54,950 tok/s
+step  4096  loss 3.8182  gnorm 0.344  54,620 tok/s
+step  4096  dev 3.8370
+[00:03:47] train rand3 seed=18 rc=0
+[00:03:58] eval rand3 seed=18 done
+[00:03:58] START fixed4 seed=18
+looped-inject-gain: 8,654,592 params on cuda loss_all=False
+step   128  loss 5.4795  gnorm 0.806  46,565 tok/s
+step   256  loss 5.0512  gnorm 0.744  47,138 tok/s
+step   384  loss 4.8400  gnorm 0.616  47,142 tok/s
+step   512  loss 4.6457  gnorm 0.510  47,149 tok/s
+step   512  dev 4.9872
+step   640  loss 4.5071  gnorm 0.446  47,152 tok/s
+step   768  loss 4.3908  gnorm 0.444  47,150 tok/s
+step   896  loss 4.3299  gnorm 0.427  47,151 tok/s
+step  1024  loss 4.1974  gnorm 0.411  47,149 tok/s
+step  1024  dev 4.6118
+step  1152  loss 4.1096  gnorm 0.400  46,996 tok/s
+step  1280  loss 4.0175  gnorm 0.390  47,147 tok/s
+step  1408  loss 4.0594  gnorm 0.412  47,144 tok/s
+step  1536  loss 4.0546  gnorm 0.362  47,147 tok/s
+step  1536  dev 4.4174
+step  1664  loss 3.9640  gnorm 0.402  47,146 tok/s
+step  1792  loss 4.0282  gnorm 0.372  47,143 tok/s
+step  1920  loss 3.8737  gnorm 0.400  47,147 tok/s
+step  2048  loss 3.9566  gnorm 0.381  47,147 tok/s
+step  2048  dev 4.3588
+step  2176  loss 3.7656  gnorm 0.372  46,983 tok/s
+step  2304  loss 3.8920  gnorm 0.413  47,147 tok/s
+step  2432  loss 3.8514  gnorm 0.372  47,149 tok/s
+step  2560  loss 3.8129  gnorm 0.373  47,148 tok/s
+step  2560  dev 4.2474
+step  2688  loss 3.7975  gnorm 0.396  47,149 tok/s
+step  2816  loss 3.8092  gnorm 0.422  47,120 tok/s
+step  2944  loss 3.6723  gnorm 0.414  47,124 tok/s
+step  3072  loss 3.7422  gnorm 0.377  47,101 tok/s
+step  3072  dev 4.1759
+step  3200  loss 3.7107  gnorm 0.382  46,978 tok/s
+step  3328  loss 3.6668  gnorm 0.421  47,141 tok/s
+step  3456  loss 3.6888  gnorm 0.383  47,105 tok/s
+step  3584  loss 3.6416  gnorm 0.397  47,117 tok/s
+step  3584  dev 4.1878
+step  3712  loss 3.6143  gnorm 0.408  47,122 tok/s
+step  3840  loss 3.6425  gnorm 0.423  47,142 tok/s
+step  3968  loss 3.6195  gnorm 0.425  47,133 tok/s
+step  4096  loss 3.7026  gnorm 0.418  47,141 tok/s
+step  4096  dev 4.1636
+[00:15:58] train fixed4 seed=18 rc=0
+[00:16:08] eval fixed4 seed=18 done
+[00:16:08] START rand4 seed=18
+looped-inject-gain: 8,654,592 params on cuda loss_all=True
+step   128  loss 5.5297  gnorm 0.836  41,173 tok/s
+step   256  loss 5.1534  gnorm 0.759  42,001 tok/s
+step   384  loss 4.8921  gnorm 0.463  41,555 tok/s
+step   512  loss 4.6984  gnorm 0.403  41,011 tok/s
+step   512  dev 4.6925
+step   640  loss 4.5802  gnorm 0.373  41,484 tok/s
+step   768  loss 4.4712  gnorm 0.374  40,823 tok/s
+step   896  loss 4.4306  gnorm 0.340  42,349 tok/s
+step  1024  loss 4.2976  gnorm 0.320  40,569 tok/s
+step  1024  dev 4.3980
+step  1152  loss 4.2161  gnorm 0.324  40,091 tok/s
+step  1280  loss 4.1278  gnorm 0.318  40,522 tok/s
+step  1408  loss 4.2097  gnorm 0.333  41,358 tok/s
+step  1536  loss 4.1512  gnorm 0.307  41,772 tok/s
+step  1536  dev 4.2149
+step  1664  loss 4.0652  gnorm 0.323  41,016 tok/s
+step  1792  loss 4.1308  gnorm 0.322  41,853 tok/s
+step  1920  loss 3.9623  gnorm 0.320  41,316 tok/s
+step  2048  loss 4.0349  gnorm 0.319  41,210 tok/s
+step  2048  dev 4.0839
+step  2176  loss 3.8839  gnorm 0.323  40,961 tok/s
+step  2304  loss 3.9810  gnorm 0.326  40,487 tok/s
+step  2432  loss 3.9414  gnorm 0.324  40,947 tok/s
+step  2560  loss 3.9039  gnorm 0.324  40,965 tok/s
+step  2560  dev 3.9799
+step  2688  loss 3.9005  gnorm 0.328  43,016 tok/s
+step  2816  loss 3.8965  gnorm 0.332  40,769 tok/s
+step  2944  loss 3.7751  gnorm 0.326  41,437 tok/s
+step  3072  loss 3.8469  gnorm 0.327  41,446 tok/s
+step  3072  dev 3.9038
+step  3200  loss 3.8304  gnorm 0.337  40,362 tok/s
+step  3328  loss 3.7904  gnorm 0.337  40,042 tok/s
+step  3456  loss 3.7728  gnorm 0.338  41,786 tok/s
+step  3584  loss 3.7298  gnorm 0.337  40,402 tok/s
+step  3584  dev 3.8503
+step  3712  loss 3.7229  gnorm 0.343  41,487 tok/s
+step  3840  loss 3.7726  gnorm 0.360  41,258 tok/s
+step  3968  loss 3.7183  gnorm 0.365  41,412 tok/s
+step  4096  loss 3.8028  gnorm 0.343  41,056 tok/s
+step  4096  dev 3.8237
+[00:29:51] train rand4 seed=18 rc=0
+[00:30:01] eval rand4 seed=18 done
+[00:30:01] START fixed3 seed=19
+looped-inject-gain: 8,654,592 params on cuda loss_all=False
+step   128  loss 5.5963  gnorm 0.784  60,557 tok/s
+step   256  loss 5.0637  gnorm 0.547  61,655 tok/s
+step   384  loss 4.8465  gnorm 0.465  61,666 tok/s
+step   512  loss 4.5974  gnorm 0.436  61,648 tok/s
+step   512  dev 4.6943
+step   640  loss 4.5949  gnorm 0.423  61,488 tok/s
+step   768  loss 4.3777  gnorm 0.378  61,494 tok/s
+step   896  loss 4.3708  gnorm 0.383  61,462 tok/s
+step  1024  loss 4.2352  gnorm 0.362  61,498 tok/s
+step  1024  dev 4.3453
+step  1152  loss 4.2136  gnorm 0.377  61,245 tok/s
+step  1280  loss 4.1392  gnorm 0.378  61,501 tok/s
+step  1408  loss 4.1207  gnorm 0.356  61,491 tok/s
+step  1536  loss 4.1048  gnorm 0.356  61,495 tok/s
+step  1536  dev 4.1573
+step  1664  loss 3.9098  gnorm 0.374  61,500 tok/s
+step  1792  loss 4.0312  gnorm 0.346  61,501 tok/s
+step  1920  loss 3.9439  gnorm 0.359  61,501 tok/s
+step  2048  loss 3.8118  gnorm 0.368  61,499 tok/s
+step  2048  dev 4.0395
+step  2176  loss 3.8873  gnorm 0.372  61,243 tok/s
+step  2304  loss 3.8251  gnorm 0.356  61,498 tok/s
+step  2432  loss 3.9294  gnorm 0.388  61,508 tok/s
+step  2560  loss 3.8433  gnorm 0.373  61,511 tok/s
+step  2560  dev 3.9369
+step  2688  loss 3.7969  gnorm 0.360  61,501 tok/s
+step  2816  loss 3.6869  gnorm 0.360  61,506 tok/s
+step  2944  loss 3.7655  gnorm 0.358  61,506 tok/s
+step  3072  loss 3.7858  gnorm 0.370  61,506 tok/s
+step  3072  dev 3.8625
+step  3200  loss 3.6342  gnorm 0.375  61,253 tok/s
+step  3328  loss 3.6863  gnorm 0.358  61,497 tok/s
+step  3456  loss 3.6775  gnorm 0.367  61,509 tok/s
+step  3584  loss 3.6161  gnorm 0.376  61,506 tok/s
+step  3584  dev 3.8047
+step  3712  loss 3.7478  gnorm 0.377  61,511 tok/s
+step  3840  loss 3.6930  gnorm 0.407  61,506 tok/s
+step  3968  loss 3.7099  gnorm 0.408  61,505 tok/s
+step  4096  loss 3.6407  gnorm 0.408  61,509 tok/s
+step  4096  dev 3.7732
+[00:39:15] train fixed3 seed=19 rc=0
+[00:39:26] eval fixed3 seed=19 done
+[00:39:26] START thin seed=19
+thin: 8,919,296 params on cuda loss_all=False
+step   128  loss 6.1815  gnorm 0.687  76,296 tok/s
+step   256  loss 5.4661  gnorm 0.466  77,203 tok/s
+step   384  loss 5.0804  gnorm 0.403  77,481 tok/s
+step   512  loss 4.8007  gnorm 0.372  76,071 tok/s
+step   512  dev 4.8512
+step   640  loss 4.7515  gnorm 0.357  76,470 tok/s
+step   768  loss 4.4981  gnorm 0.326  76,773 tok/s
+step   896  loss 4.5195  gnorm 0.327  76,845 tok/s
+step  1024  loss 4.3550  gnorm 0.329  78,066 tok/s
+step  1024  dev 4.4382
+step  1152  loss 4.2949  gnorm 0.316  79,395 tok/s
+step  1280  loss 4.2124  gnorm 0.310  80,691 tok/s
+step  1408  loss 4.2035  gnorm 0.313  81,184 tok/s
+step  1536  loss 4.1635  gnorm 0.316  81,153 tok/s
+step  1536  dev 4.2200
+step  1664  loss 3.9836  gnorm 0.325  80,947 tok/s
+step  1792  loss 4.1147  gnorm 0.307  80,966 tok/s
+step  1920  loss 4.0216  gnorm 0.327  80,734 tok/s
+step  2048  loss 3.8916  gnorm 0.314  80,577 tok/s
+step  2048  dev 4.0948
+step  2176  loss 3.9612  gnorm 0.314  78,920 tok/s
+step  2304  loss 3.9129  gnorm 0.321  76,486 tok/s
+step  2432  loss 3.9984  gnorm 0.333  63,480 tok/s
+step  2560  loss 3.9138  gnorm 0.326  77,722 tok/s
+step  2560  dev 3.9959
+step  2688  loss 3.8750  gnorm 0.322  77,489 tok/s
+step  2816  loss 3.7717  gnorm 0.325  78,981 tok/s
+step  2944  loss 3.8440  gnorm 0.330  79,449 tok/s
+step  3072  loss 3.8245  gnorm 0.324  80,342 tok/s
+step  3072  dev 3.9203
+step  3200  loss 3.7146  gnorm 0.340  79,547 tok/s
+step  3328  loss 3.7413  gnorm 0.331  81,130 tok/s
+step  3456  loss 3.7632  gnorm 0.350  81,077 tok/s
+step  3584  loss 3.6932  gnorm 0.353  79,276 tok/s
+step  3584  dev 3.8637
+step  3712  loss 3.8254  gnorm 0.340  78,002 tok/s
+step  3840  loss 3.7708  gnorm 0.373  77,102 tok/s
+step  3968  loss 3.7793  gnorm 0.371  80,370 tok/s
+step  4096  loss 3.6921  gnorm 0.365  79,625 tok/s
+step  4096  dev 3.8337
+[00:46:40] train thin seed=19 rc=0
+[00:46:59] eval thin seed=19 done
+[00:46:59] START rand3 seed=19
+looped-inject-gain: 8,654,592 params on cuda loss_all=True
+step   128  loss 5.6433  gnorm 0.827  53,326 tok/s
+step   256  loss 5.1182  gnorm 0.546  55,354 tok/s
+step   384  loss 4.9009  gnorm 0.430  54,229 tok/s
+step   512  loss 4.6255  gnorm 0.400  54,096 tok/s
+step   512  dev 4.7062
+step   640  loss 4.6235  gnorm 0.370  54,949 tok/s
+step   768  loss 4.4335  gnorm 0.332  54,817 tok/s
+step   896  loss 4.4424  gnorm 0.332  55,697 tok/s
+step  1024  loss 4.3043  gnorm 0.321  53,230 tok/s
+step  1024  dev 4.3875
+step  1152  loss 4.2533  gnorm 0.314  53,723 tok/s
+step  1280  loss 4.1884  gnorm 0.313  55,660 tok/s
+step  1408  loss 4.1699  gnorm 0.305  55,418 tok/s
+step  1536  loss 4.1524  gnorm 0.315  56,322 tok/s
+step  1536  dev 4.1889
+step  1664  loss 3.9515  gnorm 0.329  54,190 tok/s
+step  1792  loss 4.1056  gnorm 0.316  53,594 tok/s
+step  1920  loss 3.9960  gnorm 0.308  54,577 tok/s
+step  2048  loss 3.8899  gnorm 0.315  54,823 tok/s
+step  2048  dev 4.0753
+step  2176  loss 3.9572  gnorm 0.329  55,708 tok/s
+step  2304  loss 3.9055  gnorm 0.319  54,895 tok/s
+step  2432  loss 3.9830  gnorm 0.321  55,674 tok/s
+step  2560  loss 3.9132  gnorm 0.327  53,061 tok/s
+step  2560  dev 3.9788
+step  2688  loss 3.8758  gnorm 0.316  55,366 tok/s
+step  2816  loss 3.7612  gnorm 0.313  54,561 tok/s
+step  2944  loss 3.8413  gnorm 0.328  55,558 tok/s
+step  3072  loss 3.8512  gnorm 0.318  54,615 tok/s
+step  3072  dev 3.9081
+step  3200  loss 3.7123  gnorm 0.333  54,072 tok/s
+step  3328  loss 3.7607  gnorm 0.321  54,179 tok/s
+step  3456  loss 3.7759  gnorm 0.337  54,126 tok/s
+step  3584  loss 3.7057  gnorm 0.337  55,137 tok/s
+step  3584  dev 3.8548
+step  3712  loss 3.8279  gnorm 0.330  55,127 tok/s
+step  3840  loss 3.7800  gnorm 0.358  54,751 tok/s
+step  3968  loss 3.7839  gnorm 0.360  55,254 tok/s
+step  4096  loss 3.7134  gnorm 0.347  54,208 tok/s
+step  4096  dev 3.8271
+[00:57:20] train rand3 seed=19 rc=0
+[00:57:31] eval rand3 seed=19 done
+[00:57:31] START fixed4 seed=19
+looped-inject-gain: 8,654,592 params on cuda loss_all=False
+step   128  loss 5.6012  gnorm 0.897  46,461 tok/s
+step   256  loss 5.0593  gnorm 0.622  47,080 tok/s
+step   384  loss 4.8361  gnorm 0.491  47,146 tok/s
+step   512  loss 4.5748  gnorm 0.432  47,084 tok/s
+step   512  dev 4.8334
+step   640  loss 4.5597  gnorm 0.419  46,975 tok/s
+step   768  loss 4.3312  gnorm 0.390  47,037 tok/s
+step   896  loss 4.3305  gnorm 0.372  46,946 tok/s
+step  1024  loss 4.2115  gnorm 0.395  46,951 tok/s
+step  1024  dev 4.5639
+step  1152  loss 4.1662  gnorm 0.382  46,808 tok/s
+step  1280  loss 4.1087  gnorm 0.379  47,029 tok/s
+step  1408  loss 4.0930  gnorm 0.365  47,042 tok/s
+step  1536  loss 4.0770  gnorm 0.371  47,039 tok/s
+step  1536  dev 4.4260
+step  1664  loss 3.8795  gnorm 0.403  47,045 tok/s
+step  1792  loss 4.0083  gnorm 0.368  47,041 tok/s
+step  1920  loss 3.9258  gnorm 0.355  47,038 tok/s
+step  2048  loss 3.8013  gnorm 0.362  47,034 tok/s
+step  2048  dev 4.3533
+step  2176  loss 3.8745  gnorm 0.398  46,886 tok/s
+step  2304  loss 3.8100  gnorm 0.383  47,038 tok/s
+step  2432  loss 3.9068  gnorm 0.392  47,036 tok/s
+step  2560  loss 3.8171  gnorm 0.369  47,039 tok/s
+step  2560  dev 4.2728
+step  2688  loss 3.7813  gnorm 0.356  47,038 tok/s
+step  2816  loss 3.6699  gnorm 0.370  47,038 tok/s
+step  2944  loss 3.7483  gnorm 0.362  47,038 tok/s
+step  3072  loss 3.7611  gnorm 0.374  47,040 tok/s
+step  3072  dev 4.2129
+step  3200  loss 3.6152  gnorm 0.385  46,890 tok/s
+step  3328  loss 3.6626  gnorm 0.368  47,039 tok/s
+step  3456  loss 3.6566  gnorm 0.380  47,005 tok/s
+step  3584  loss 3.6011  gnorm 0.389  46,893 tok/s
+step  3584  dev 4.1805
+step  3712  loss 3.7282  gnorm 0.383  44,982 tok/s
+step  3840  loss 3.6742  gnorm 0.417  45,788 tok/s
+step  3968  loss 3.6881  gnorm 0.410  45,719 tok/s
+step  4096  loss 3.6299  gnorm 0.409  45,055 tok/s
+step  4096  dev 4.1443
+[01:09:36] train fixed4 seed=19 rc=0
+[01:09:46] eval fixed4 seed=19 done
+[01:09:46] START rand4 seed=19
+looped-inject-gain: 8,654,592 params on cuda loss_all=True
+step   128  loss 5.6393  gnorm 0.839  40,149 tok/s
+step   256  loss 5.1211  gnorm 0.545  41,617 tok/s
+step   384  loss 4.9004  gnorm 0.447  41,066 tok/s
+step   512  loss 4.6370  gnorm 0.384  40,269 tok/s
+step   512  dev 4.7052
+step   640  loss 4.6342  gnorm 0.387  41,334 tok/s
+step   768  loss 4.4252  gnorm 0.340  41,274 tok/s
+step   896  loss 4.4464  gnorm 0.351  42,187 tok/s
+step  1024  loss 4.3065  gnorm 0.333  40,229 tok/s
+step  1024  dev 4.3833
+step  1152  loss 4.2485  gnorm 0.325  40,634 tok/s
+step  1280  loss 4.1730  gnorm 0.330  41,775 tok/s
+step  1408  loss 4.1746  gnorm 0.316  41,606 tok/s
+step  1536  loss 4.1411  gnorm 0.324  42,281 tok/s
+step  1536  dev 4.1787
+step  1664  loss 3.9627  gnorm 0.340  40,905 tok/s
+step  1792  loss 4.0898  gnorm 0.336  40,271 tok/s
+step  1920  loss 3.9814  gnorm 0.333  40,892 tok/s
+step  2048  loss 3.8726  gnorm 0.334  41,160 tok/s
+step  2048  dev 4.0621
+step  2176  loss 3.9462  gnorm 0.351  42,620 tok/s
+step  2304  loss 3.8900  gnorm 0.328  41,855 tok/s
+step  2432  loss 3.9652  gnorm 0.343  42,208 tok/s
+step  2560  loss 3.8967  gnorm 0.349  39,480 tok/s
+step  2560  dev 3.9651
+step  2688  loss 3.8603  gnorm 0.336  42,288 tok/s
+step  2816  loss 3.7481  gnorm 0.337  41,269 tok/s
+step  2944  loss 3.8157  gnorm 0.336  41,100 tok/s
+step  3072  loss 3.8167  gnorm 0.334  40,538 tok/s
+step  3072  dev 3.8897
+step  3200  loss 3.7000  gnorm 0.347  40,502 tok/s
+step  3328  loss 3.7339  gnorm 0.336  40,262 tok/s
+step  3456  loss 3.7639  gnorm 0.345  40,431 tok/s
+step  3584  loss 3.6669  gnorm 0.368  40,496 tok/s
+step  3584  dev 3.8366
+step  3712  loss 3.8096  gnorm 0.343  41,452 tok/s
+step  3840  loss 3.7529  gnorm 0.381  41,235 tok/s
+step  3968  loss 3.7805  gnorm 0.380  41,634 tok/s
+step  4096  loss 3.6876  gnorm 0.361  40,522 tok/s
+step  4096  dev 3.8071
+[01:23:31] train rand4 seed=19 rc=0
+[01:23:41] eval rand4 seed=19 done
+[01:23:41] ALL_LOOP_DONE

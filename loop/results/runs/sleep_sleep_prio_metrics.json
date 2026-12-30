@@ -1,0 +1,28 @@
+{
+ "arm": "sleep_prio",
+ "before": {
+  "old_loss": 6.6918148422241215,
+  "new_loss": 4.604176165262858
+ },
+ "after": {
+  "old_loss": 6.716819089253743,
+  "new_loss": 4.652138646443685
+ },
+ "old_delta": 0.025004247029621673,
+ "new_delta": 0.0479624811808268,
+ "args": {
+  "arm": "sleep_prio",
+  "out": "./exp/sleep_sleep_prio",
+  "base": "./loop_clean_run",
+  "data": "./sleep_data",
+  "steps": 512,
+  "lr": 0.0006,
+  "min_lr": 6e-05,
+  "warmup": 32,
+  "micro": 4,
+  "accum": 4,
+  "seed": 17
+ },
+ "params": 32247552,
+ "sec": 113.9
+}

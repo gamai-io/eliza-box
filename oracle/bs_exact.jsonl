@@ -1,0 +1,80 @@
+{"id": "exact-0000", "kind": "pdv", "question": "Koliki je PDV (17%) na osnovicu 1053.53 KM?", "answer": "179.10 KM", "answer_num": 179.1, "params": {"base": 1053.53}}
+{"id": "exact-0001", "kind": "pdv", "question": "Koliko ukupno iznosi račun bez PDV-a 1617.25 KM sa PDV-om 17%?", "answer": "1892.18 KM", "answer_num": 1892.18, "params": {"base": 1617.25}}
+{"id": "exact-0002", "kind": "pdv", "question": "Cijena sa PDV-om je 2248.48 KM. Kolika je osnovica bez PDV-a (17%)?", "answer": "1921.78 KM", "answer_num": 1921.78, "params": {"total": 2248.48}}
+{"id": "exact-0003", "kind": "pdv", "question": "Koliki je PDV (17%) na osnovicu 593.46 KM?", "answer": "100.89 KM", "answer_num": 100.89, "params": {"base": 593.46}}
+{"id": "exact-0004", "kind": "pdv", "question": "Koliko ukupno iznosi račun bez PDV-a 1536.89 KM sa PDV-om 17%?", "answer": "1798.16 KM", "answer_num": 1798.16, "params": {"base": 1536.89}}
+{"id": "exact-0005", "kind": "pdv", "question": "Cijena sa PDV-om je 1654.80 KM. Kolika je osnovica bez PDV-a (17%)?", "answer": "1414.36 KM", "answer_num": 1414.36, "params": {"total": 1654.8}}
+{"id": "exact-0006", "kind": "pdv", "question": "Koliki je PDV (17%) na osnovicu 1329.54 KM?", "answer": "226.02 KM", "answer_num": 226.02, "params": {"base": 1329.54}}
+{"id": "exact-0007", "kind": "pdv", "question": "Koliko ukupno iznosi račun bez PDV-a 238.12 KM sa PDV-om 17%?", "answer": "278.60 KM", "answer_num": 278.6, "params": {"base": 238.12}}
+{"id": "exact-0008", "kind": "pdv", "question": "Cijena sa PDV-om je 85.80 KM. Kolika je osnovica bez PDV-a (17%)?", "answer": "73.33 KM", "answer_num": 73.33, "params": {"total": 85.8}}
+{"id": "exact-0009", "kind": "pdv", "question": "Koliki je PDV (17%) na osnovicu 780.66 KM?", "answer": "132.71 KM", "answer_num": 132.71, "params": {"base": 780.66}}
+{"id": "exact-0010", "kind": "pdv", "question": "Koliko ukupno iznosi račun bez PDV-a 1497.86 KM sa PDV-om 17%?", "answer": "1752.50 KM", "answer_num": 1752.5, "params": {"base": 1497.86}}
+{"id": "exact-0011", "kind": "pdv", "question": "Cijena sa PDV-om je 608.07 KM. Kolika je osnovica bez PDV-a (17%)?", "answer": "519.72 KM", "answer_num": 519.72, "params": {"total": 608.07}}
+{"id": "exact-0012", "kind": "pdv", "question": "Koliki je PDV (17%) na osnovicu 1013.17 KM?", "answer": "172.24 KM", "answer_num": 172.24, "params": {"base": 1013.17}}
+{"id": "exact-0013", "kind": "pdv", "question": "Koliko ukupno iznosi račun bez PDV-a 648.52 KM sa PDV-om 17%?", "answer": "758.77 KM", "answer_num": 758.77, "params": {"base": 648.52}}
+{"id": "exact-0014", "kind": "pdv", "question": "Cijena sa PDV-om je 1984.00 KM. Kolika je osnovica bez PDV-a (17%)?", "answer": "1695.73 KM", "answer_num": 1695.73, "params": {"total": 1984.0}}
+{"id": "exact-0015", "kind": "percent", "question": "Proizvod košta 4728.71 KM i ima popust 20%. Koliko košta poslije popusta?", "answer": "3782.97 KM", "answer_num": 3782.97, "params": {"price": 4728.71, "discount": 20}}
+{"id": "exact-0016", "kind": "percent", "question": "Koliko iznosi 25% od 730.83?", "answer": "182.71", "answer_num": 182.71, "params": {"price": 730.83, "percent": 25}}
+{"id": "exact-0017", "kind": "percent", "question": "Proizvod košta 357.85 KM i ima popust 10%. Koliko košta poslije popusta?", "answer": "322.07 KM", "answer_num": 322.07, "params": {"price": 357.85, "discount": 10}}
+{"id": "exact-0018", "kind": "percent", "question": "Koliko iznosi 30% od 797.03?", "answer": "239.11", "answer_num": 239.11, "params": {"price": 797.03, "percent": 30}}
+{"id": "exact-0019", "kind": "percent", "question": "Proizvod košta 2687.64 KM i ima popust 30%. Koliko košta poslije popusta?", "answer": "1881.35 KM", "answer_num": 1881.35, "params": {"price": 2687.64, "discount": 30}}
+{"id": "exact-0020", "kind": "percent", "question": "Koliko iznosi 25% od 1089.55?", "answer": "272.39", "answer_num": 272.39, "params": {"price": 1089.55, "percent": 25}}
+{"id": "exact-0021", "kind": "percent", "question": "Proizvod košta 661.33 KM i ima popust 30%. Koliko košta poslije popusta?", "answer": "462.93 KM", "answer_num": 462.93, "params": {"price": 661.33, "discount": 30}}
+{"id": "exact-0022", "kind": "percent", "question": "Koliko iznosi 15% od 3211.93?", "answer": "481.79", "answer_num": 481.79, "params": {"price": 3211.93, "percent": 15}}
+{"id": "exact-0023", "kind": "percent", "question": "Proizvod košta 2077.89 KM i ima popust 25%. Koliko košta poslije popusta?", "answer": "1558.42 KM", "answer_num": 1558.42, "params": {"price": 2077.89, "discount": 25}}
+{"id": "exact-0024", "kind": "percent", "question": "Koliko iznosi 20% od 4701.89?", "answer": "940.38", "answer_num": 940.38, "params": {"price": 4701.89, "percent": 20}}
+{"id": "exact-0025", "kind": "percent", "question": "Proizvod košta 3218.87 KM i ima popust 25%. Koliko košta poslije popusta?", "answer": "2414.15 KM", "answer_num": 2414.15, "params": {"price": 3218.87, "discount": 25}}
+{"id": "exact-0026", "kind": "percent", "question": "Koliko iznosi 20% od 750.96?", "answer": "150.19", "answer_num": 150.19, "params": {"price": 750.96, "percent": 20}}
+{"id": "exact-0027", "kind": "percent", "question": "Proizvod košta 4076.22 KM i ima popust 15%. Koliko košta poslije popusta?", "answer": "3464.79 KM", "answer_num": 3464.79, "params": {"price": 4076.22, "discount": 15}}
+{"id": "exact-0028", "kind": "percent", "question": "Koliko iznosi 15% od 138.28?", "answer": "20.74", "answer_num": 20.74, "params": {"price": 138.28, "percent": 15}}
+{"id": "exact-0029", "kind": "percent", "question": "Proizvod košta 2879.93 KM i ima popust 30%. Koliko košta poslije popusta?", "answer": "2015.95 KM", "answer_num": 2015.95, "params": {"price": 2879.93, "discount": 30}}
+{"id": "exact-0030", "kind": "unit", "question": "Pretvori 88.98 km u m.", "answer": "88980 m", "answer_num": 88980.0, "params": {"value": 88.98, "from": "km", "to": "m"}}
+{"id": "exact-0031", "kind": "unit", "question": "Pretvori 239.90 m u cm.", "answer": "23990 cm", "answer_num": 23990.0, "params": {"value": 239.9, "from": "m", "to": "cm"}}
+{"id": "exact-0032", "kind": "unit", "question": "Pretvori 94.02 kg u g.", "answer": "94020 g", "answer_num": 94020.0, "params": {"value": 94.02, "from": "kg", "to": "g"}}
+{"id": "exact-0033", "kind": "unit", "question": "Pretvori 193.71 l u ml.", "answer": "193710 ml", "answer_num": 193710.0, "params": {"value": 193.71, "from": "l", "to": "ml"}}
+{"id": "exact-0034", "kind": "unit", "question": "Pretvori 217.01 h u min.", "answer": "13020.6 min", "answer_num": 13020.6, "params": {"value": 217.01, "from": "h", "to": "min"}}
+{"id": "exact-0035", "kind": "unit", "question": "Pretvori 60.12 min u s.", "answer": "3607.2 s", "answer_num": 3607.2, "params": {"value": 60.12, "from": "min", "to": "s"}}
+{"id": "exact-0036", "kind": "unit", "question": "Pretvori 139.43 m u mm.", "answer": "139430 mm", "answer_num": 139430.0, "params": {"value": 139.43, "from": "m", "to": "mm"}}
+{"id": "exact-0037", "kind": "unit", "question": "Pretvori 239.37 t u kg.", "answer": "239370 kg", "answer_num": 239370.0, "params": {"value": 239.37, "from": "t", "to": "kg"}}
+{"id": "exact-0038", "kind": "unit", "question": "Pretvori 131.97 km u m.", "answer": "131970 m", "answer_num": 131970.0, "params": {"value": 131.97, "from": "km", "to": "m"}}
+{"id": "exact-0039", "kind": "unit", "question": "Pretvori 90.25 m u cm.", "answer": "9025 cm", "answer_num": 9025.0, "params": {"value": 90.25, "from": "m", "to": "cm"}}
+{"id": "exact-0040", "kind": "unit", "question": "Pretvori 67.17 kg u g.", "answer": "67170 g", "answer_num": 67170.0, "params": {"value": 67.17, "from": "kg", "to": "g"}}
+{"id": "exact-0041", "kind": "unit", "question": "Pretvori 196.72 l u ml.", "answer": "196720 ml", "answer_num": 196720.0, "params": {"value": 196.72, "from": "l", "to": "ml"}}
+{"id": "exact-0042", "kind": "unit", "question": "Pretvori 48.59 h u min.", "answer": "2915.4 min", "answer_num": 2915.4, "params": {"value": 48.59, "from": "h", "to": "min"}}
+{"id": "exact-0043", "kind": "unit", "question": "Pretvori 151.17 min u s.", "answer": "9070.2 s", "answer_num": 9070.2, "params": {"value": 151.17, "from": "min", "to": "s"}}
+{"id": "exact-0044", "kind": "unit", "question": "Pretvori 139.11 m u mm.", "answer": "139110 mm", "answer_num": 139110.0, "params": {"value": 139.11, "from": "m", "to": "mm"}}
+{"id": "exact-0045", "kind": "unit", "question": "Pretvori 138.59 t u kg.", "answer": "138590 kg", "answer_num": 138590.0, "params": {"value": 138.59, "from": "t", "to": "kg"}}
+{"id": "exact-0046", "kind": "unit", "question": "Pretvori 32.81 km u m.", "answer": "32810 m", "answer_num": 32810.0, "params": {"value": 32.81, "from": "km", "to": "m"}}
+{"id": "exact-0047", "kind": "unit", "question": "Pretvori 164.81 m u cm.", "answer": "16481 cm", "answer_num": 16481.0, "params": {"value": 164.81, "from": "m", "to": "cm"}}
+{"id": "exact-0048", "kind": "unit", "question": "Pretvori 229.17 kg u g.", "answer": "229170 g", "answer_num": 229170.0, "params": {"value": 229.17, "from": "kg", "to": "g"}}
+{"id": "exact-0049", "kind": "unit", "question": "Pretvori 80.06 l u ml.", "answer": "80060 ml", "answer_num": 80060.0, "params": {"value": 80.06, "from": "l", "to": "ml"}}
+{"id": "exact-0050", "kind": "date", "question": "Koji datum je 25 dana poslije 20.06.2026?", "answer": "15.07.2026", "answer_num": "15.07.2026", "params": {"base": "2026-06-20", "days": 25}}
+{"id": "exact-0051", "kind": "date", "question": "Koji datum je 149 dana poslije 22.10.2026?", "answer": "20.03.2027", "answer_num": "20.03.2027", "params": {"base": "2026-10-22", "days": 149}}
+{"id": "exact-0052", "kind": "date", "question": "Koji datum je 86 dana poslije 20.05.2026?", "answer": "14.08.2026", "answer_num": "14.08.2026", "params": {"base": "2026-05-20", "days": 86}}
+{"id": "exact-0053", "kind": "date", "question": "Koji datum je 13 dana poslije 05.01.2026?", "answer": "18.01.2026", "answer_num": "18.01.2026", "params": {"base": "2026-01-05", "days": 13}}
+{"id": "exact-0054", "kind": "date", "question": "Koji datum je 5 dana poslije 28.06.2026?", "answer": "03.07.2026", "answer_num": "03.07.2026", "params": {"base": "2026-06-28", "days": 5}}
+{"id": "exact-0055", "kind": "date", "question": "Koji datum je 70 dana poslije 28.08.2026?", "answer": "06.11.2026", "answer_num": "06.11.2026", "params": {"base": "2026-08-28", "days": 70}}
+{"id": "exact-0056", "kind": "date", "question": "Koji datum je 163 dana poslije 31.08.2026?", "answer": "10.02.2027", "answer_num": "10.02.2027", "params": {"base": "2026-08-31", "days": 163}}
+{"id": "exact-0057", "kind": "date", "question": "Koji datum je 51 dana poslije 28.01.2026?", "answer": "20.03.2026", "answer_num": "20.03.2026", "params": {"base": "2026-01-28", "days": 51}}
+{"id": "exact-0058", "kind": "date", "question": "Koji datum je 67 dana poslije 08.06.2026?", "answer": "14.08.2026", "answer_num": "14.08.2026", "params": {"base": "2026-06-08", "days": 67}}
+{"id": "exact-0059", "kind": "date", "question": "Koji datum je 125 dana poslije 08.02.2026?", "answer": "13.06.2026", "answer_num": "13.06.2026", "params": {"base": "2026-02-08", "days": 125}}
+{"id": "exact-0060", "kind": "date", "question": "Koji datum je 159 dana poslije 11.01.2026?", "answer": "19.06.2026", "answer_num": "19.06.2026", "params": {"base": "2026-01-11", "days": 159}}
+{"id": "exact-0061", "kind": "date", "question": "Koji datum je 135 dana poslije 16.10.2026?", "answer": "28.02.2027", "answer_num": "28.02.2027", "params": {"base": "2026-10-16", "days": 135}}
+{"id": "exact-0062", "kind": "date", "question": "Koji datum je 104 dana poslije 12.03.2026?", "answer": "24.06.2026", "answer_num": "24.06.2026", "params": {"base": "2026-03-12", "days": 104}}
+{"id": "exact-0063", "kind": "date", "question": "Koji datum je 152 dana poslije 06.09.2026?", "answer": "05.02.2027", "answer_num": "05.02.2027", "params": {"base": "2026-09-06", "days": 152}}
+{"id": "exact-0064", "kind": "date", "question": "Koji datum je 47 dana poslije 20.07.2026?", "answer": "05.09.2026", "answer_num": "05.09.2026", "params": {"base": "2026-07-20", "days": 47}}
+{"id": "exact-0065", "kind": "arith", "question": "Jedna kutija ima 9 komada, imamo 7 kutija i još 5 komada. Koliko komada ukupno?", "answer": "68", "answer_num": 68, "params": {"a": 9, "b": 7, "c": 5}}
+{"id": "exact-0066", "kind": "arith", "question": "Jedna kutija ima 24 komada, imamo 4 kutija i još 30 komada. Koliko komada ukupno?", "answer": "126", "answer_num": 126, "params": {"a": 24, "b": 4, "c": 30}}
+{"id": "exact-0067", "kind": "arith", "question": "Jedna kutija ima 9 komada, imamo 3 kutija i još 27 komada. Koliko komada ukupno?", "answer": "54", "answer_num": 54, "params": {"a": 9, "b": 3, "c": 27}}
+{"id": "exact-0068", "kind": "arith", "question": "Jedna kutija ima 20 komada, imamo 7 kutija i još 26 komada. Koliko komada ukupno?", "answer": "166", "answer_num": 166, "params": {"a": 20, "b": 7, "c": 26}}
+{"id": "exact-0069", "kind": "arith", "question": "Jedna kutija ima 13 komada, imamo 15 kutija i još 11 komada. Koliko komada ukupno?", "answer": "206", "answer_num": 206, "params": {"a": 13, "b": 15, "c": 11}}
+{"id": "exact-0070", "kind": "arith", "question": "Jedna kutija ima 4 komada, imamo 5 kutija i još 30 komada. Koliko komada ukupno?", "answer": "50", "answer_num": 50, "params": {"a": 4, "b": 5, "c": 30}}
+{"id": "exact-0071", "kind": "arith", "question": "Jedna kutija ima 16 komada, imamo 4 kutija i još 23 komada. Koliko komada ukupno?", "answer": "87", "answer_num": 87, "params": {"a": 16, "b": 4, "c": 23}}
+{"id": "exact-0072", "kind": "arith", "question": "Jedna kutija ima 12 komada, imamo 7 kutija i još 22 komada. Koliko komada ukupno?", "answer": "106", "answer_num": 106, "params": {"a": 12, "b": 7, "c": 22}}
+{"id": "exact-0073", "kind": "arith", "question": "Jedna kutija ima 15 komada, imamo 10 kutija i još 3 komada. Koliko komada ukupno?", "answer": "153", "answer_num": 153, "params": {"a": 15, "b": 10, "c": 3}}
+{"id": "exact-0074", "kind": "arith", "question": "Jedna kutija ima 20 komada, imamo 4 kutija i još 18 komada. Koliko komada ukupno?", "answer": "98", "answer_num": 98, "params": {"a": 20, "b": 4, "c": 18}}
+{"id": "exact-0075", "kind": "arith", "question": "Jedna kutija ima 23 komada, imamo 6 kutija i još 8 komada. Koliko komada ukupno?", "answer": "146", "answer_num": 146, "params": {"a": 23, "b": 6, "c": 8}}
+{"id": "exact-0076", "kind": "arith", "question": "Jedna kutija ima 20 komada, imamo 7 kutija i još 19 komada. Koliko komada ukupno?", "answer": "159", "answer_num": 159, "params": {"a": 20, "b": 7, "c": 19}}
+{"id": "exact-0077", "kind": "arith", "question": "Jedna kutija ima 8 komada, imamo 15 kutija i još 10 komada. Koliko komada ukupno?", "answer": "130", "answer_num": 130, "params": {"a": 8, "b": 15, "c": 10}}
+{"id": "exact-0078", "kind": "arith", "question": "Jedna kutija ima 4 komada, imamo 14 kutija i još 29 komada. Koliko komada ukupno?", "answer": "85", "answer_num": 85, "params": {"a": 4, "b": 14, "c": 29}}
+{"id": "exact-0079", "kind": "arith", "question": "Jedna kutija ima 18 komada, imamo 12 kutija i još 13 komada. Koliko komada ukupno?", "answer": "229", "answer_num": 229, "params": {"a": 18, "b": 12, "c": 13}}
