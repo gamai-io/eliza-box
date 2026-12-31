@@ -5,6 +5,8 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/report-CC%20BY%204.0-lightgrey)](paper/ELIZA_BOX_REPORT.md)
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25799763.svg)](https://doi.org/10.5281/zenodo.25799763)
 
+**v1.1.0 version DOI:** [10.5281/zenodo.25839404](https://doi.org/10.5281/zenodo.25839404) · **Release:** [v1.1.0](https://github.com/gamai-io/eliza-box/releases/tag/v1.1.0)
+
 Technical report + reproducible prototypes + raw results for making very small language models (8M–1B) disproportionately
 useful by combining **deterministic external computation** with **looped depth** and **sleep-style consolidation**.
 
