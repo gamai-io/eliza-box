@@ -91,3 +91,22 @@ Code: Apache-2.0 (`LICENSE`). Report/paper: CC BY 4.0. If you cite this work, us
   doi = {10.5281/zenodo.25799763}
 }
 ```
+
+## v1.1.0 — deterministic verifier package (2026-12-31)
+
+Adds a standalone, testable `eliza_box` package (`eliza_box/verifier.py`, `oracle.py`, `tool_schema.py`, `rules.py`, `normalizer.py`, `cli.py`, `api.py`) with **fuzzy citation repair** for RAG answers:
+
+- citation `[ID]` must exist and match the provided chunk; common model typos (leading zero, 1-char difference) are repaired deterministically
+- answer must be grounded in the provided context (content-word overlap >= 0.5); otherwise fail-closed: `"Nema odgovora u tekstu."`
+- oracle: PDV 17%, percentages, units, dates, arithmetic; JSON tool-call schema validation
+- 17/17 unit tests pass (`python3 -m unittest discover -s tests -q`)
+
+Measured on frozen sets (same logic as v1.0.0):
+
+| Check | Result |
+|---|---:|
+| `bs_exact` / `bs_script` / `bs_toolcall` / `bs_techqa` | 80/80 · 40/40 · 50/50 · 60/60 (identical trace hashes to v1.0.0) |
+| DocQA dev200 (2.4B RAG v3 raw outputs, passage given) | 153/200 = 76.5% → **159/200 = 79.5%** after verifier (7 changed, 6 fixed, 0 broken) |
+| Tool JSON schema tests | gold 20/20 and 50/50; 6/6 corrupted inputs rejected |
+
+Caveats: oracle sets are synthetic/template-based; verifier is a safety layer, not a general reasoning solution.

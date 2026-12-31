@@ -1,0 +1,80 @@
+# Bosnian ELIZA-style deterministic script (social / repair / clarify only; never facts)
+version: 1
+rules:
+  - name: greeting
+    keywords: ["zdravo", "halo", "dobar dan", "dobro jutro", "dobra večer", "cao", "ćao"]
+    rank: 10
+    responses:
+      - "Zdravo! Kako mogu pomoći?"
+      - "Dobar dan. Šta trebaš?"
+  - name: thanks
+    keywords: ["hvala", "zahvaljujem", "hvala ti"]
+    rank: 9
+    responses:
+      - "Nema na čemu."
+      - "Drago mi je da pomaže."
+  - name: goodbye
+    keywords: ["dovidjenja", "doviđenja", "vidimo se", "zbogom", "cao"]
+    rank: 9
+    responses:
+      - "Doviđenja!"
+      - "Vidimo se."
+  - name: name
+    keywords: ["kako se zoves", "kako se zoveš", "tvoje ime", "ko si ti", "o sebi", "nešto o sebi", "nešto o sebi", "kako da te pozovem", "kako da te zovem"]
+    rank: 8
+    responses:
+      - "Ja sam GAMA asistent."
+      - "Zovem se GAMA."
+  - name: repeat_request
+    keywords: ["ponovi", "opet", "nisi jasan", "ne razumijem", "šta si rekao", "sta si rekao"]
+    rank: 8
+    responses:
+      - "Naravno — šta tačno želiš da ponovim?"
+      - "Ponoviću prethodni odgovor."
+  - name: simplify_request
+    keywords: ["pojednostavi", "komplikovano", "kao da imam 5 godina", "kratko"]
+    rank: 8
+    responses:
+      - "U redu, pojednostaviću. Koji dio?"
+      - "Reci koji dio da skratim."
+  - name: correction
+    keywords: ["nije tacno", "nije tačno", "greska", "greška", "oprosti", "izvini", "ne valja", "rekao sam ti", "sto puta", "već sto puta"]
+    rank: 8
+    responses:
+      - "Izvinjavam se — šta da ispravim?"
+      - "Hvala što si javio, ispraviću."
+  - name: echo
+    keywords: ["ponovi za mnom"]
+    rank: 12
+    responses:
+      - "OK, ponavljam."
+      - "Dobar dan"
+  - name: unclear
+    keywords: ["ne znam", "ne mogu da odlucim", "ne mogu da odlučim", "sta mislis", "šta misliš"]
+    rank: 6
+    responses:
+      - "Treba mi malo više konteksta. O čemu tačno?"
+      - "Navedi dvije opcije pa ćemo uporediti."
+  - name: waiting
+    keywords: ["halo", "jesi tu", "jesi li tu", "kako stojis", "kako stojiš"]
+    rank: 6
+    responses:
+      - "Tu sam — šta trebaš?"
+  - name: confirm
+    keywords: ["jesi siguran", "jesi li siguran", "provjeri", "provjeri izvor"]
+    rank: 7
+    responses:
+      - "Provjeriću izvor i reći ću ti ako nisam siguran."
+  - name: farewell_wait
+    keywords: ["cuti", "ćuti", "cekaj", "čekaj", "stani"]
+    rank: 6
+    responses:
+      - "U redu, čekam tvoj sljedeći upit."
+fallback:
+  action: "abstain_or_route_to_model"
+  responses:
+    - "Nisam siguran kako da pomognem na osnovu pravila — proslijediću pitanje modelu."
+rotation: true
+memory: true
+notes:
+  - "ELIZA sloj se koristi samo za social/repair/clarify; za činjenice i zadatke ide ruter na KB/alate/model."
